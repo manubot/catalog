@@ -36,7 +36,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -188,7 +188,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -283,7 +283,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -350,7 +350,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -484,7 +484,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -905,7 +905,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -1025,7 +1025,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -1099,7 +1099,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -1292,7 +1292,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -1343,7 +1343,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -1420,7 +1420,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -1569,7 +1569,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -1850,7 +1850,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -1930,7 +1930,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -2096,8 +2096,8 @@
       "title": "Introducing yt 4.0: Analysis and Visualization of Volumetric Data",
       "authors": "Project, Turk, Goldbaum, ZuHone, Hummels, Ji, Lang, Munk, Smith, Kowalik, Val-Borro, Coughlin, et al",
       "journal": "Manubot",
-      "date_iso": "2026-11-30",
-      "date_human": "Nov 2026",
+      "date_iso": "2026-12-07",
+      "date_human": "Dec 2026",
       "csl_item": {
         "id": "1AIP8Sp9Y",
         "type": "report",
@@ -2368,7 +2368,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -2376,8 +2376,8 @@
           "date-parts": [
             [
               "2026",
-              11,
-              30
+              12,
+              7
             ]
           ]
         },
@@ -2422,7 +2422,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -2570,7 +2570,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -2636,7 +2636,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -2777,15 +2777,44 @@
       "url": "https://laurentperrinet.github.io/2019-05_illusions-visuelles/",
       "citation": "url:https://laurentperrinet.github.io/2019-05_illusions-visuelles/",
       "thumbnail_url": "https://raw.githubusercontent.com/laurentperrinet/2019-05_illusions-visuelles/master/thumbnail.png",
-      "title": null,
-      "authors": "",
-      "journal": null,
-      "date_iso": null,
-      "date_human": null,
+      "title": "Des illusions visuelles aux hallucinations: une porte sur la perception",
+      "authors": "Perrinet",
+      "journal": "Manubot",
+      "date_iso": "2020-10-14",
+      "date_human": "Oct 2020",
       "csl_item": {
-        "URL": "https://laurentperrinet.github.io/2019-05_illusions-visuelles/",
-        "type": "webpage",
         "id": "nRVC0eJT",
+        "type": "report",
+        "language": "fr-FR",
+        "publisher": "Manubot",
+        "source": "laurentperrinet.github.io",
+        "title": "Des illusions visuelles aux hallucinations: une porte sur la perception",
+        "title-short": "Des illusions visuelles aux hallucinations",
+        "URL": "https://laurentperrinet.github.io/2019-05_illusions-visuelles/",
+        "author": [
+          {
+            "family": "Perrinet",
+            "given": "Laurent U."
+          }
+        ],
+        "accessed": {
+          "date-parts": [
+            [
+              "2026",
+              12,
+              8
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              "2020",
+              10,
+              14
+            ]
+          ]
+        },
         "note": "This CSL Item was generated by Manubot v0.5.3 from its persistent identifier (standard_id).\nstandard_id: url:https://laurentperrinet.github.io/2019-05_illusions-visuelles/"
       }
     },
@@ -2818,7 +2847,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -2899,7 +2928,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -3028,7 +3057,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -3192,7 +3221,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -3324,7 +3353,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -3427,7 +3456,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -3540,7 +3569,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -3592,7 +3621,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -3648,7 +3677,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -3803,7 +3832,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -3853,7 +3882,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -4036,7 +4065,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -4243,7 +4272,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -4458,7 +4487,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -4624,7 +4653,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -4993,7 +5022,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -5060,7 +5089,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -5376,7 +5405,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -6006,7 +6035,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -6098,7 +6127,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -6273,7 +6302,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -6393,7 +6422,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -6555,7 +6584,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -6747,7 +6776,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -6877,7 +6906,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -7047,7 +7076,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -7229,7 +7258,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -7416,7 +7445,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -7550,7 +7579,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -7631,7 +7660,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -7683,7 +7712,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -7789,7 +7818,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -7980,7 +8009,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -8168,7 +8197,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -8182,6 +8211,57 @@
           ]
         },
         "note": "This CSL Item was generated by Manubot v0.5.3 from its persistent identifier (standard_id).\nstandard_id: url:https://habi.github.io/sticklebacks-manuscript/"
+      }
+    },
+    "preprint": {
+      "citation": "doi:10.22541/authorea.15013221/v1",
+      "url": "https://doi.org/hcwfvv",
+      "title": "From multi-specimen scans to individual bones: automated extraction and efficient, label-guided segmentation of stickleback micro-CT data",
+      "authors": "Haberthür, Sulser, Christen, Peichel, Hlushchuk",
+      "journal": "Wiley",
+      "date_iso": "2026-12-02",
+      "date_human": "Dec 2026",
+      "csl_item": {
+        "publisher": "Wiley",
+        "abstract": "<jats:p>The threespine stickleback (*Gasterosteus aculeatus*) is a well-recognized model system for understanding adaptation to divergent habitats. For example, benthic (benthos-feeding) and limnetic (water-column-feeding) populations differ in phenotypic traits associated with dietary specialization. Studying evolutionary change in such systems often requires analyzing hundreds of individuals. However, quantitative analysis of feeding structures---particularly jaws and complex internal branchial anatomy---remains time-consuming, requiring destructive sampling and fine dissection skills. X-ray microtomography enables nondestructive, high-resolution imaging, but the resulting data volumes and processing demands often make it impractical at population scales. To address this, we developed an automated separation and analysis pipeline based on Jupyter notebooks and the Biomedisa segmentation platform. Up to six fish are scanned at once, the multi-specimen scans are automatically separated into reproducible, documented single-specimen datasets, and targeted anatomical structures are segmented with a deep learning model trained on a small set of hand-labeled specimens. We applied this pipeline to 38 multi-specimen scans comprising 215 specimens from benthic and limnetic stickleback populations. Scanning several fish at once was about 5.5 times faster than scanning them individually, and the trained model (Dice score 0.92 on validation data) segmented a specimen in seconds instead of the 10--15 minutes needed manually. A geometric morphometric case study of the first two ceratobranchial bones showed that shape variation is driven mainly by lake of origin, with small but significant differences between ecotypes that were most pronounced in the second ceratobranchial. The pipeline turns multi-specimen micro-CT scans into analysis-ready datasets of individual specimens; the only manual step is recording which fish was placed in which compartment. All code, data, and the 3D-printable sample holder are openly available; the separation has already been applied to more taxa, and the approach can be adapted to other taxa, sample holders, and anatomical structures.</jats:p>",
+        "DOI": "10.22541/authorea.15013221/v1",
+        "type": "manuscript",
+        "source": "Crossref",
+        "title": "From multi-specimen scans to individual bones: automated extraction and efficient, label-guided segmentation of stickleback micro-CT data",
+        "author": [
+          {
+            "given": "David",
+            "family": "Haberthür"
+          },
+          {
+            "given": "R. Benjamin",
+            "family": "Sulser"
+          },
+          {
+            "given": "Sheila",
+            "family": "Christen"
+          },
+          {
+            "given": "Catherine",
+            "family": "Peichel"
+          },
+          {
+            "given": "Ruslan",
+            "family": "Hlushchuk"
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              2
+            ]
+          ]
+        },
+        "URL": "https://doi.org/hcwfvv",
+        "id": "IVJmOXEa",
+        "note": "This CSL Item was generated by Manubot v0.5.3 from its persistent identifier (standard_id).\nstandard_id: doi:10.22541/authorea.15013221/v1"
       }
     },
     "extras": {}
@@ -8224,7 +8304,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -8384,7 +8464,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -8543,7 +8623,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -8779,7 +8859,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -8900,7 +8980,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -8952,7 +9032,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -9681,7 +9761,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -10471,7 +10551,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -10630,7 +10710,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -10811,7 +10891,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -10986,7 +11066,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -11297,7 +11377,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -11449,7 +11529,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -11547,7 +11627,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -11653,7 +11733,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -11763,7 +11843,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -11913,7 +11993,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -12056,7 +12136,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -12149,7 +12229,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -12312,7 +12392,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -12616,7 +12696,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -12734,7 +12814,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -12874,7 +12954,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
@@ -13126,7 +13206,7 @@
             [
               "2026",
               12,
-              4
+              8
             ]
           ]
         },
